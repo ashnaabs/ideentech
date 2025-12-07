@@ -1,0 +1,35 @@
+{
+ "cards": [
+  {
+   "card": "Monthly Maintenance Cost"
+  },
+  {
+   "card": "Total Overdue Tasks"
+  },
+  {
+   "card": "Total Completed Maintenance"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Maintenance Status Distribution",
+   "width": "Half"
+  },
+  {
+   "chart": "Monthly Maintenance Cost",
+   "width": "Half"
+  }
+ ],
+ "creation": "2025-12-07 21:40:53.801474",
+ "dashboard_name": "Machine Maintenance",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2025-12-07 21:45:28.532312",
+ "modified_by": "ashhsa7846@gmail.cm",
+ "module": "maintenance",
+ "name": "Machine Maintenance",
+ "owner": "ashhsa7846@gmail.cm"
+}
